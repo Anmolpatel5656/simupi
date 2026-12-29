@@ -14,7 +14,7 @@ export function adminClient(): SupabaseClient {
 }
 
 export function publicAuthClient(): SupabaseClient {
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  const key = process.env.SUPABASE_PUBLISHABLE_KEY;
   if (!URL || !key) throw new Error('Supabase public environment is incomplete.');
   return createClient(URL, key, {
     auth: { autoRefreshToken: false, persistSession: false, detectSessionInUrl: false },
