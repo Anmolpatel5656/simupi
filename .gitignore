@@ -1,0 +1,48 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+private/*
+!private/.gitkeep
+*.log
+.DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Dependencies and build output
+node_modules/
+.next/
+.netlify/
+out/
+dist/
+coverage/
+
+# Local tooling
+.vercel/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+!.env.template
+node_modules/
+.next/
+.netlify/
+out/
+dist/
+coverage/
+.vercel/
+
+# Local Supabase state
+supabase/.temp/
+
+# Local deployment logs
+deployment-log.txt

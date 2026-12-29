@@ -1,0 +1,10 @@
+IMPORTANT REVIEW NOTES
+
+- The existing public.ensure_rls event trigger is preserved; it auto-enables RLS on public tables. Migration 1 and migration 5 also explicitly enable RLS.
+- New internal schema name: virtual_upi_private. Run the preflight SQL query before applying to confirm this schema does not already exist.
+- The auth.users trigger expects email aliases of the form <normalized_username>@users.virtualupi.test and raw_user_meta_data keys username and mobile_number.
+- Auth Admin API provisioning and PIN hashing are separate from SQL migrations. The demo seed script is the next implementation deliverable after migrations are applied.
+- PIN hashes must be Argon2id strings created by trusted Node.js code using a strong server-side pepper. Never expose the pepper or service-role key to the browser.
+- process_virtual_transfer is service_role-only. The backend must validate the caller's Supabase JWT and use auth.uid() from the verified user session as p_sender_user_id; never accept sender_user_id directly from the browser.
+- The SQL function handles atomic wallet updates, ledger entries, transaction records, row locking, transfer limits, and idempotency. Failed requests roll back and do not create a successful transaction row.
+- Review SQL and run a dry run before any remote push.

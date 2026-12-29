@@ -1,0 +1,2 @@
+-- Demo Auth identities are provisioned through a trusted Node.js script using Supabase Auth Admin API.
+-- Do not insert directly into auth.users from a SQL seed file.

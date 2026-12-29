@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "supabase": "^3.8.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "argon2": "^0.45.3"
+  }
+}
