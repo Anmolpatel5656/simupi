@@ -21,7 +21,7 @@ Set these in Netlify Project configuration → Environment variables, for Produc
 Deploy Previews as appropriate. Then trigger a fresh deploy.
 
 - `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+- `SUPABASE_PUBLISHABLE_KEY` (read only by server code; do not add a `NEXT_PUBLIC_` prefix)
 - `SUPABASE_URL`
 - `SUPABASE_SECRET_KEY` (server only; secret)
 - `UPI_PIN_PEPPER` (server only; secret)

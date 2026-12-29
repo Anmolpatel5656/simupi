@@ -12,7 +12,7 @@ IMPORTANT BEFORE APPLYING
    SUPABASE_SECRET_KEY
    UPI_PIN_PEPPER
    NEXT_PUBLIC_SUPABASE_URL
-   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+   SUPABASE_PUBLISHABLE_KEY
 5. Start using the known working command:
    Set-Location "C:\Users\User\virtual upi\frontend"
    & "C:\Program Files\nodejs\node.exe" ".\node_modules\next\dist\bin\next" dev

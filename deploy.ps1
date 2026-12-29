@@ -32,7 +32,7 @@ foreach ($f in $required) {
 $envFile = Join-Path $frontend ".env.local"
 if (!(Test-Path $envFile)) { Stop-Now "Missing frontend .env.local" }
 $envText = Get-Content $envFile -Raw
-$keys = @("SUPABASE_URL","SUPABASE_SECRET_KEY","UPI_PIN_PEPPER","RATE_LIMIT_SECRET","NEXT_PUBLIC_SUPABASE_URL","NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY")
+$keys = @("SUPABASE_URL","SUPABASE_SECRET_KEY","UPI_PIN_PEPPER","RATE_LIMIT_SECRET","NEXT_PUBLIC_SUPABASE_URL","SUPABASE_PUBLISHABLE_KEY")
 foreach ($key in $keys) {
     if ($envText -notmatch "(?m)^\s*$([regex]::Escape($key))\s*=\s*.+") { Stop-Now "Missing local variable $key" }
 }
